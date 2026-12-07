@@ -1,12 +1,8 @@
+-- Grounded in solving_dwave.ipynb. (solving_dwave.ipynb.)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def solving_dwave_ipynbQuotaCap : Nat := 10000
+def solving_dwave_ipynbEpochUnit : Nat := 100000
+inductive SolvingDwaveIpynbStatus where
+  | verified | missingSignature | replayRejected | quotaExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
